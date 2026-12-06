@@ -1,0 +1,3 @@
+601|PET Plastic Granules|500.5|250|KG
+602|Plastic Color|100|180|KG
+774100722|PET Test Granules|500|250|KG

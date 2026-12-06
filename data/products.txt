@@ -1,0 +1,10 @@
+301|File Test Bottle|500|12|150
+11|shampo|250|10|1000
+15|honney bottels|500|20|5000
+774100720|PBMMS Automated Test Bottle|500|15.5|250
+301|File Test Bottle|500|12|150
+50|BottleA|500|10|100
+30|BottleB|500|8|200
+70|BottleC|1000|15|150
+20|BottleD|100|5|300
+40|BottleE|750|12|120

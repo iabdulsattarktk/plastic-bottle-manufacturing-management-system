@@ -1,0 +1,7 @@
+501|ABC Cosmetics|Ali Khan|03001234567|Islamabad
+774100721|PBMMS Test Company|Test Contact|03001234567|Islamabad
+501|ABC Cosmetics|Ali Khan|03001234567|Islamabad
+56|koch be |5675464|345634563456346|asdfghjkl
+601|Alpha Plastics|Ali|03001234567|Islamabad
+602|Beta Plastics|Ahmed|03007654321|RawalPindi
+603|Gamma Plastics|Usman |03001112223|Lahore
